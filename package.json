@@ -1,0 +1,51 @@
+{
+  "name": "flowstage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "bench": "tsx scripts/run-benchmark.ts",
+    "eval:agent": "tsx scripts/eval-agent-36.ts",
+    "eval:rag": "tsx scripts/eval-rag-80.ts",
+    "verify:mcp": "tsx scripts/verify-mcp-client.ts",
+    "e2e": "node scripts/e2e-verify.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "docx": "^9.16.2",
+    "docx-preview": "^0.4.1",
+    "framer-motion": "^12.12.1",
+    "lucide-react": "^0.511.0",
+    "msedge-tts": "^2.1.1",
+    "next": "^15.3.2",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.3",
+    "tailwind-merge": "^3.3.0",
+    "undici": "^8.14.0",
+    "unpdf": "^2.2.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "eslint": "^9.27.0",
+    "eslint-config-next": "^15.3.2",
+    "playwright-core": "^1.65.2",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.8.3",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,44 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+~$*
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env files (keep template .env.example, strictly ignore real local secrets)
+.env*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# local runtime persistence & doc build cache
+/.data/
+/.doc-assets/
+scripts/__pycache__/
+
+# deployment archives & word artifacts
+*.tar.gz
+*.zip
+*.docx
+
+# large legacy pptx/pdf binary archives (served on live demo server & full release archive)
+/public/ppt-templates/files/
+/public/ppt-templates/pdfs/
+/public/ppt-templates/edited/
