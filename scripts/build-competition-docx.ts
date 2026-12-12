@@ -505,7 +505,7 @@ async function main() {
     styledTable(
       ["交付与评审配置项", "内容 / 操作指引（提交前可直接在 Word 中编辑替换）"],
       [
-        ["GitHub 开源仓库地址", "【请填写：https://github.com/your-username/flowstage】"],
+        ["GitHub 开源仓库地址", "https://github.com/LUFFY-6/FlowStage"],
         ["在线演示地址（公网可直连）", "http://119.13.88.44（中国香港 BGP 公网服务器，80 端口免备案直连）"],
         ["评委登录入口路由", "/login（验证通过后自动跳转 /judge 评审工作台，全站在线 AI 自动免填密钥解锁）"],
         ["独立评委账号 A（已绑定专线）", "账号：judge1@review.local（或 reviewer-1）   |   密码：Judge1@FlowStage2026"],
